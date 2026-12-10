@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shalom Hellas · Building Bridges Between New York's Greek and Jewish Communities</title>
+<meta name="description" content="A year-long series of concerts, exhibitions, panels, culinary programs and convenings uniting New York's Greek Orthodox Christian and Jewish communities, January to December 2027.">
+<meta name="theme-color" content="#0E3A75">
+<meta property="og:title" content="Shalom Hellas">
+<meta property="og:description" content="Building bridges between New York's Greek and Jewish communities, January to December 2027.">
+<meta property="og:image" content="assets/social-avatar.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Source+Sans+3:wght@400;600;700&family=Frank+Ruhl+Libre:wght@700&family=GFS+Didot&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Shalom Hellas, home">
+      <img src="assets/mark.svg" alt="">
+      <span>
+        <span class="brand-name" aria-hidden="true">SHAL<img class="ring-o" src="assets/ring-o.svg" alt=""><span class="plain-o">O</span>M HELLAS</span>
+        <span class="brand-langs" aria-hidden="true"><span class="he" lang="he" dir="rtl">שלום</span><span class="dot">·</span><span class="el" lang="el">Ελλάς</span></span>
+      </span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E3A75" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="photos.html">Photos</a></li>
+        <li><a href="press.html">Press</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero on-dark">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">January – December 2027</p>
+        <h1>Building Bridges Between New York's Greek and Jewish Communities</h1>
+        <p class="lead">A year-long series of concerts, exhibitions, panels, culinary programs and intimate convenings uniting New York's Greek Orthodox Christian and Jewish communities around shared history, music, food and moral memory.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="events.html">See all events</a>
+          <a class="btn btn-outline-light" href="events.html#subscribe">Subscribe to the calendar</a>
+        </div>
+      </div>
+      <img class="hero-mark" src="assets/mark-reversed.svg" alt="">
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Upcoming Events</h2>
+      <div class="grid" data-upcoming="3"></div>
+      <div class="btn-row" style="margin-top: 20px">
+        <a class="btn btn-blue" href="events.html">Full calendar</a>
+        <span data-eventbrite-wrap><a class="btn btn-outline" data-eventbrite href="#">Tickets on Eventbrite</a></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <h2>Six Ways We Bring Our Communities Together</h2>
+      <p>At least one major public event every month across the five boroughs, Long Island and Westchester.</p>
+      <div class="grid grid-3">
+        <div class="card"><h3>Joint Concerts</h3><p>Greek Jewish and Greek Christian choirs and performers on shared stages, sharing the music their traditions hold in common.</p></div>
+        <div class="card"><h3>Culinary Series</h3><p>A Greek Christian chef and a Greek Jewish chef cook together and teach the overlap in their cuisines.</p></div>
+        <div class="card"><h3>Public Panels</h3><p>Interfaith panels on shared traditions, texts and holy sites, plus arts, business and civic leaders in conversation.</p></div>
+        <div class="card"><h3>Intimate Convenings</h3><p>Small gatherings that build one-on-one relationships between Greek and Jewish leaders, rabbis and Greek Christian clergy.</p></div>
+        <div class="card"><h3>Archdiocese Keynote</h3><p>Archbishop of America Elpidophoros and Chief Rabbi of Athens and All Greece Gabriel Negrin in public conversation.</p></div>
+        <div class="card"><h3>Museum Exhibitions</h3><p>Two Jewish Museum of Greece exhibitions come to New York: The Good Shepherds and Art of Memory and Commemoration.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>In the Press</h2>
+      <div data-press="3"></div>
+      <p style="margin-top: 16px"><a href="press.html">All press coverage</a></p>
+    </div>
+  </section>
+
+  <section class="section on-dark" id="newsletter">
+    <div class="wrap">
+      <h2>Stay in Touch</h2>
+      <p>News of upcoming events, photos and press, straight to your inbox.</p>
+      <form class="signup" data-newsletter>
+        <label for="nl-email">Email address</label>
+        <div class="row">
+          <input id="nl-email" type="email" name="EMAIL" autocomplete="email" required placeholder="you@example.com">
+          <button class="btn btn-gold" type="submit">Sign up</button>
+        </div>
+        <p class="form-message" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="langs"><span class="he" lang="he" dir="rtl">שלום</span><span class="dot" aria-hidden="true">·</span><span class="el" lang="el">Ελλάς</span></div>
+    <p class="fine">Shalom Hellas is a program of the Sephardic Jewish Brotherhood of America.</p>
+    <ul class="footer-links" data-footer-links></ul>
+    <p class="fine">© <span data-year>2027</span> Sephardic Jewish Brotherhood of America</p>
+  </div>
+</footer>
+
+<script src="site-config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

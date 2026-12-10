@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photos · Shalom Hellas</title>
+<meta name="description" content="Photo albums from Shalom Hellas concerts, exhibitions, panels and culinary programs.">
+<meta name="theme-color" content="#0E3A75">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Source+Sans+3:wght@400;600;700&family=Frank+Ruhl+Libre:wght@700&family=GFS+Didot&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Shalom Hellas, home">
+      <img src="assets/mark.svg" alt="">
+      <span>
+        <span class="brand-name" aria-hidden="true">SHAL<img class="ring-o" src="assets/ring-o.svg" alt=""><span class="plain-o">O</span>M HELLAS</span>
+        <span class="brand-langs" aria-hidden="true"><span class="he" lang="he" dir="rtl">שלום</span><span class="dot">·</span><span class="el" lang="el">Ελλάς</span></span>
+      </span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E3A75" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="photos.html" aria-current="page">Photos</a></li>
+        <li><a href="press.html">Press</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="wrap">
+      <h1>Photos</h1>
+      <p class="lead">Moments from a year of shared music, food, memory and conversation. Select an event to open its full album.</p>
+      <div class="grid grid-3" data-photos></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="langs"><span class="he" lang="he" dir="rtl">שלום</span><span class="dot" aria-hidden="true">·</span><span class="el" lang="el">Ελλάς</span></div>
+    <p class="fine">Shalom Hellas is a program of the Sephardic Jewish Brotherhood of America.</p>
+    <p><a href="index.html#newsletter">Sign up for the newsletter</a></p>
+    <ul class="footer-links" data-footer-links></ul>
+    <p class="fine">© <span data-year>2027</span> Sephardic Jewish Brotherhood of America</p>
+  </div>
+</footer>
+
+<script src="site-config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
